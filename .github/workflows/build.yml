@@ -25,7 +25,7 @@ jobs:
 
       - run: flutter pub get
       
-      - run: rm -f test/widget_test.dart
+      - run: Remove-Item -Path test\widget_test.dart -Force -ErrorAction SilentlyContinue
 
       - run: flutter test
 
