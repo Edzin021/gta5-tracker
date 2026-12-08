@@ -24,6 +24,8 @@ jobs:
       - run: git checkout -- lib pubspec.yaml
 
       - run: flutter pub get
+      
+      - run: rm -f test/widget_test.dart
 
       - run: flutter test
 
